@@ -1,1 +1,1 @@
-# Regresi-n-Lineal-Poisson--Estimaci-n-tasa-esperada-de-asaltos-en-la-CDMX
+# Regresion lineal Poisson para estimar la tasa esperada de asaltos en la CDMX dada cierta combinación de factores
